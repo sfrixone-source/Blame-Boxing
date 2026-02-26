@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Blame Boxing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🥊 Blame Boxing</h1>
+    <div class="cart">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Guantes Profesionales de Boxeo</h2>
+    <p>Envíos a todo Ecuador 🇪🇨</p>
+  </section>
+
+  <section class="products">
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?w=400" />
+      <h3>Blame Pro Red</h3>
+      <p>$79.99</p>
+      <button onclick="addToCart('Blame Pro Red',79.99)">Añadir al carrito</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=400" />
+      <h3>Blame Elite Black</h3>
+      <p>$89.99</p>
+      <button onclick="addToCart('Blame Elite Black',89.99)">Añadir al carrito</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=400" />
+      <h3>Blame Training Blue</h3>
+      <p>$69.99</p>
+      <button onclick="addToCart('Blame Training Blue',69.99)">Añadir al carrito</button>
+    </div>
+
+  </section>
+
+  <section class="checkout">
+    <h2>Finalizar Compra</h2>
+    <button onclick="checkout()">Comprar por WhatsApp</button>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>
